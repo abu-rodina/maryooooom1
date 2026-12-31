@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#330817">
+<title>إلى مريوم ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap');
+:root{--wine:#330817;--wine2:#4a0d22;--gold:#e8c77c;--cream:#fff6e6;--ink:#482b2b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 38%,#64152e 0%,#3b0a1c 46%,#210510 100%);color:var(--cream);font-family:'Cairo',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#f5d58d 1px,transparent 1.5px);background-size:47px 53px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.08}to{opacity:.32}}
+.particles{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.particle{position:absolute;bottom:-30px;color:#d64c6c;opacity:.65;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+main{position:relative;z-index:1;max-width:680px;margin:auto;min-height:100vh;padding:26px 18px 55px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.kicker{font-family:'Amiri',serif;color:#e7c98a;letter-spacing:1px;font-size:17px;margin-top:28px}
+h1,h2,p{margin-top:0}
+h1{font-family:'Amiri',serif;font-size:clamp(32px,8vw,49px);font-weight:700;color:#f1d99e;margin:12px 0 5px;text-shadow:0 0 22px #d79b54}
+.subtitle{font-family:'Amiri',serif;color:#e7c7c5;font-size:19px}
+.screen{width:100%;display:none;flex-direction:column;align-items:center;animation:fade .8s ease both}
+.screen.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.gold-btn{border:1px solid #f1d99e;color:#3a0a1c;background:linear-gradient(110deg,#b88b45,#f7dfa0,#b88b45);padding:13px 28px;border-radius:30px;font-family:'Cairo',sans-serif;font-weight:700;font-size:15px;box-shadow:0 7px 25px #12030b80;cursor:pointer;margin-top:25px}
+.gold-btn:active{transform:scale(.97)}
+.intro-heart{font-size:42px;margin:24px 0 12px;animation:beat 1.5s infinite}
+@keyframes beat{50%{transform:scale(1.16)}}
+.envelope-wrap{margin-top:30px;width:min(88vw,390px);height:245px;position:relative;perspective:900px;cursor:pointer;filter:drop-shadow(0 16px 28px #10020b99)}
+.envelope{position:absolute;inset:25px 0 0;background:linear-gradient(145deg,#8e1d43,#5b102b);border-radius:5px;overflow:hidden;border:1px solid #b85b70}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,#a52b50 50%,transparent 50.7%),linear-gradient(-32deg,transparent 49.5%,#a52b50 50%,transparent 50.7%)}
+.flap{position:absolute;z-index:3;top:25px;left:0;width:100%;height:125px;transform-origin:top;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(160deg,#b52b55,#75142f);border-top:1px solid #d06a7d;transition:transform 1s ease;backface-visibility:hidden}
+.seal{position:absolute;z-index:4;left:50%;top:122px;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0b9,#c49a4e 65%,#88602c);display:grid;place-items:center;color:#65132d;font-size:22px;box-shadow:0 3px 12px #280414}
+.envelope-label{position:absolute;z-index:2;bottom:22px;left:0;right:0;color:#f5d99a;font-family:'Amiri',serif;font-size:20px}
+.envelope-wrap.open .flap{transform:rotateX(180deg);z-index:0}
+.envelope-wrap.open .seal{opacity:0;transition:.3s}
+.tap-hint{font-size:13px;color:#d7b9b8;margin-top:8px}
+.letter{display:none;width:100%;max-width:600px;margin-top:30px;background:var(--cream);color:var(--ink);padding:clamp(20px,5vw,38px);border:7px double #b99a68;box-shadow:0 12px 35px #10020b99;text-align:right;position:relative}
+.letter.show{display:block;animation:letterUp 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes letterUp{from{opacity:0;transform:translateY(45px) scale(.94)}to{opacity:1;transform:none}}
+.letter h2{text-align:center;color:#7d1735;font-family:'Amiri',serif;font-size:27px;margin:0 0 22px}
+.letter p{font-family:'Amiri',serif;font-size:clamp(18px,4.6vw,21px);line-height:2.05;margin:0 0 15px;white-space:pre-line}
+.letter .signature{text-align:center;color:#871a3c;font-weight:bold;margin:25px 0 0}
+.final{font-family:'Amiri',serif;color:#f0d697;font-size:25px;margin-top:30px;line-height:1.8}
+.constellation{width:min(85vw,360px);height:230px;margin:15px auto 0;position:relative}
+.constellation svg{width:100%;height:100%;overflow:visible}
+.star{fill:#f4d995;filter:drop-shadow(0 0 5px #f4d995)}
+footer{font-size:11px;color:#b78b94;margin-top:40px;opacity:.8}
+
+.gallery{width:100%;margin:34px 0 0;display:grid;gap:18px}
+.gallery-title{font-family:'Amiri',serif;color:#f0d697;font-size:27px;margin:0}
+.photo-card{margin:0;padding:9px;background:linear-gradient(145deg,#d9bd82,#80502f);border:1px solid #edcf91;box-shadow:0 10px 26px #10020b88;border-radius:5px}
+.photo-card img{display:block;width:100%;height:auto;max-height:660px;object-fit:contain;background:#eadcc7}
+.photo-card figcaption{font-family:'Amiri',serif;color:#fff0cc;font-size:17px;padding:8px 4px 2px}
+.music-control{position:fixed;z-index:5;bottom:15px;left:15px;border:1px solid #e8c77c;border-radius:30px;background:#3a0a1cdd;color:#f5d99a;padding:9px 15px;font-family:'Cairo',sans-serif;box-shadow:0 5px 20px #10020b77;cursor:pointer;backdrop-filter:blur(8px)}
+.music-control span{margin-inline-start:6px}
+.poem-launch{margin:30px auto 0;display:block}
+.poem-card{display:none;width:100%;margin:22px 0 0;padding:clamp(20px,5vw,34px);background:linear-gradient(145deg,#fff4df,#f0dfc4);color:#512338;border:6px double #b8955e;box-shadow:0 12px 32px #10020b88;position:relative;overflow:hidden}
+.poem-card.show{display:block;animation:letterUp 1s ease both}
+.poem-card h2{font-family:'Amiri',serif;text-align:center;color:#8a1c40;font-size:29px;margin-bottom:20px}
+.poem-card p{font-family:'Amiri',serif;font-size:clamp(19px,4.8vw,23px);line-height:2.05;text-align:center;margin:0 0 15px;position:relative;z-index:1}
+.poem-card .poem-end{font-size:25px;color:#8a1c40;font-weight:bold;margin-top:22px}
+.heart-burst{position:fixed;z-index:8;pointer-events:none;animation:heartFly 2.8s ease-out forwards;font-size:24px;filter:drop-shadow(0 0 5px #e99)}
+@keyframes heartFly{0%{opacity:0;transform:translate(0,20px) scale(.4) rotate(0)}12%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-75vh) scale(1.5) rotate(var(--rot))}}
+
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="particles" id="particles"></div>
+<main>
+<section class="screen active" id="welcome">
+  <div class="kicker">هناك حكاية صغيرة تستحق أن تُروى...</div>
+  <h1>قبل أي شيء...</h1>
+  <div class="subtitle">خدي نفسًا صغيرًا، وافتحي قلبك ❤️</div>
+  <div class="intro-heart">💗</div>
+  <p class="subtitle">رسالة من قلبي لقلبك يا مريوم</p>
+  <button class="gold-btn" onclick="goToEnvelope()">ابدئي الحكاية ✨</button>
+</section>
+<section class="screen" id="envelopeScreen">
+  <div class="kicker">إلى صاحبة أجمل مكان في قلبي</div>
+  <h1>رسالة ليكي...</h1>
+  <div class="subtitle">افتحي الظرف، الكلام ده كله ليكي 🦋</div>
+  <div class="envelope-wrap" id="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="افتحي الرسالة">
+    <div class="envelope"></div><div class="flap"></div><div class="seal">♥</div>
+    <div class="envelope-label">من قلبي إلى مريوم</div>
+  </div>
+  <div class="tap-hint" id="hint">اضغطي على الظرف ليفتح 💌</div>
+  <article class="letter" id="letter">
+    <h2>إلى حبيبتي، وتاج رأسي، وفراشتي 🦋❤️</h2>
+    <p>التقيتُ بكِ في سنة 2021، وها نحن ندخل سنة 2027 وإحنا مع بعض. مررنا بالكثير من المشقّات والصعوبات، ومررنا بالفرح والمناسبات الجميلة، وكل هذه السنين التي مضت عشقتكِ فيها، بل وكل ما هو آتٍ أنا أعشقكِ به.</p>
+    <p>أكتب لكِ هذه الرسالة بكل حب، فقد جئتُ في يومي هذا لأخبركِ أنني أحبكِ على مدار السنين، وأحبكِ في هذه اللحظة أيضًا، وأنتِ تقرئين هذا الكلام من هاتفي وبجواري. ❤️</p>
+    <p>عشقتُ كل تفاصيلكِ، وكل شيء ينتسب إليكِ. سعدتُ بجواركِ، ومنحتِني الأمان والحنان والسعادة. أريد أن أكون بجانبكِ لآخر العمر، بلا شكوى أو زعل أو نكد... ماشي نكد نكد يا مريوم 😂❤️</p>
+    <p>بحبك يا أجمل تفاصيل العمر، يا طيبة حياتي وحلوها. بحبك وأنتِ الجزء الدافئ داخل قلبي، بحبك من كل أعماق قلبي، بحبك وأنتِ مصدر سعادتي وقوتي، ودايمًا بقوى بيكي، ولا أقدر أستغنى عنكِ.</p>
+    <p>وربنا يهديني وأقدر أكون لكِ، وأكون قد ثقتكِ، شخص حنون وكويس، ويقدر يسعدكِ ويطمن قلبكِ زي ما بتعملي معايا.</p>
+    <p>كل سنة وأنتِ أجمل من كل سنة، كل سنة وأنتِ الحب والكنتالوب 😂❤️</p>
+    <p>كل سنة وإحنا مع بعض لآخر العمر يا رب. ❤️</p>
+    <p>وعايز أقولك حاجة يا مريوم...</p>
+    <p>يمكن مش بعرف أعبّر كل يوم عن كل اللي جوايا، ويمكن ساعات أكون مقصّر أو مش بعرف أوصّلك قد إيه وجودك فارق معايا، بس صدقيني أنتِ مش مجرد شخص في حياتي، أنتِ بقيتي جزء من يومي ومن تفكيري ومن أحلامي.</p>
+    <p>أنا مش عايز منكِ أيام كلها مثالية، ولا عايزنا عمرنا ما نختلف، أنا عايزنا حتى وإحنا مختلفين نفضل متمسكين ببعض، نعرف نتصالح ونضحك ونرجع أحسن من الأول.</p>
+    <p>نفسي نعيش سنين كتير ونفتكر كل اللي فات ونضحك، ونقول فاكرة لما كنا كذا؟ وفاكرة أول مرة حصل كذا؟ ونفضل نعمل ذكريات جديدة مع بعض، لحد ما يبقى عندنا حكايات تكفي عمر كامل.</p>
+    <p>نفسي كل سنة تعدّي نكون أقرب لبعض، وكل حلم نحلم بيه نحققه سوا، وأكون أنا الشخص اللي تلاقيه جنبك في وقت فرحك قبل حزنك، وفي ضعفك قبل قوتك.</p>
+    <p>وفي النهاية...</p>
+    <p>لو رجع بيا الزمن لأول يوم شوفتك فيه سنة 2021، هختارك تاني، وهختار كل لحظة جمعتني بيكي، بكل حلوها وصعوبتها.</p>
+    <p>أنتِ حبيبتي، وصاحبتي، وفراشتي، وأجمل صدفة وأحلى اختيار في حياتي.</p>
+    <p class="signature">بحبك يا مريوم، والسنين الجاية كلها لينا بإذن الله. 🥹❤️<br><br>2021 → 2027 → وإلى الأبد ♾️❤️</p>
+  </article>
+  <div class="final" id="ending" hidden>كل سنة وإنتِ حبيبتي...<br>وكل السنين الجاية لينا سوا ❤️</div>
+  <div class="constellation" id="constellation" hidden>
+    <svg viewBox="0 0 360 230" aria-label="نجوم على شكل قلب">
+      <polyline points="180,198 48,92 75,45 130,52 180,100 230,52 285,45 312,92 180,198" fill="none" stroke="#e8c77c" stroke-width="1.4"/>
+      <g class="star"><circle cx="180" cy="198" r="4"/><circle cx="48" cy="92" r="3"/><circle cx="75" cy="45" r="3"/><circle cx="130" cy="52" r="3"/><circle cx="180" cy="100" r="4"/><circle cx="230" cy="52" r="3"/><circle cx="285" cy="45" r="3"/><circle cx="312" cy="92" r="3"/></g>
+    </svg>
+  </div>
+  <section class="gallery" id="gallery" hidden>
+    <h2 class="gallery-title">شوية من إحساسنا... ❤️</h2>
+    <figure class="photo-card"><img src="images/96282.jpg" alt="رسالة حب مكتوبة على ورقة داخل زهرة"><figcaption>كل سنة وإنتِ حبيبتي 🌹</figcaption></figure>
+    <figure class="photo-card"><img src="images/96281.jpg" alt="رسالة رومانسية على خلفية قلب"><figcaption>دعوة من قلبي ليكي ❤️</figcaption></figure>
+    <figure class="photo-card"><img src="images/96280.jpg" alt="كلمات حب على خلفية ورقية"><figcaption>أمنياتي الحلوة كلها معاكي ✨</figcaption></figure>
+    <figure class="photo-card"><img src="images/96279.jpg" alt="رسالة حب على خلفية قلب"><figcaption>وكل يوم نختار بعض من جديد 🦋</figcaption></figure>
+    <figure class="photo-card"><img src="images/96278.jpg" alt="صورة رومانسية مع أمنية للعام الجديد"><figcaption>2027... وكل أعوامي القادمة أتمنى تكوني معايا ♾️</figcaption></figure>
+  </section>
+  <button class="gold-btn poem-launch" id="poemButton" hidden onclick="showPoem()">قصيدة مخصوصة ليكي 🌹</button>
+  <article class="poem-card" id="poemCard">
+    <h2>إلى فراشتي... 🦋</h2>
+    <p>نظرتُ إليكِ فسحرتني تلك العيون<br>فما بالُ تلك الجفونِ تجذبني؟</p>
+    <p>مالَ قلبي إليكِ وأُغرمتُ بكلِّ افتخار<br>حتى اعترفتُ أن حبَّكِ أعظمُ انتصار</p>
+    <p>رأيتُ في عينيكِ أحلامًا وأسرار<br>وفي ابتسامتكِ يختفى كلُّ انكسار</p>
+    <p>فأنتِ لقلبي سكينةٌ وقرار<br>وأنتِ لروحي فرحةٌ بعد انتظار</p>
+    <p>فكيف أصفُ حبًّا فاقَ كلَّ الأشعار؟<br>وكيف أُخفي شوقًا تعدّى كلَّ المقدار؟</p>
+    <p>فأنتِ البدايةُ وأنتِ القرار<br>وأنتِ في قِصتي أجملُ انتصار.</p>
+    <p>فإن غِبتِ عن عيني فقلبي لا يغيب<br>وإن طال بُعدُكِ فحبُّكِ لا يخيب</p>
+    <p>أراكِ في أحلامي مع كلِّ مساء<br>وأدعو بأن تبقي لقلبي كلَّ الهناء</p>
+    <p>فما كنتُ يومًا في الهوى شاعرًا<br>حتى رأيتُ عينيكِ فصرتُ عاشقًا</p>
+    <p>أحببتُ فيكِ الروحَ قبلَ الملامح<br>وأحببتُ قلبًا بالحنانِ يسامح</p>
+    <p>سأبقى أحبكِ ما حييتُ وما بقي<br>في القلبِ نبضٌ، أو بعينيَّ بريق</p>
+    <p>فأنتِ لستِ حبيبةً مرّت بعمري<br>بل أنتِ أجملُ ما كتبهُ القدرُ لدهري.</p>
+    <p class="poem-end">❤️ إلى الأبد يا مريوم ❤️</p>
+  </article>
+</section>
+<footer>صُنعت بكل الحب، من أجلكِ أنتِ وحدكِ ❤️</footer>
+</main>
+<audio id="loveMusic" src="music.m4a" preload="auto" loop></audio>
+<button class="music-control" id="musicToggle" onclick="toggleMusic()" aria-label="تشغيل أو إيقاف الموسيقى">♫ <span>الموسيقى شغالة</span></button>
+<script>
+const music=document.getElementById('loveMusic');
+music.volume=0.65;
+function startMusic(){music.play().then(()=>{document.querySelector('#musicToggle span').textContent='إيقاف الموسيقى'}).catch(()=>{document.querySelector('#musicToggle span').textContent='اضغطي لتشغيل الموسيقى'})}
+function toggleMusic(){if(music.paused){startMusic()}else{music.pause();document.querySelector('#musicToggle span').textContent='تشغيل الموسيقى'}}
+const particleBox=document.getElementById('particles');
+for(let i=0;i<24;i++){const p=document.createElement('span');p.className='particle';p.textContent=Math.random()>.5?'♥':'✦';p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*13)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(8+Math.random()*12)+'px';particleBox.appendChild(p)}
+function goToEnvelope(){startMusic();document.getElementById('welcome').classList.remove('active');document.getElementById('envelopeScreen').classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+let opened=false;
+function openLetter(){if(opened)return;opened=true;const env=document.getElementById('envelope');env.classList.add('open');document.getElementById('hint').textContent='رسالة مخصوصة ليكي ❤️';setTimeout(()=>{document.getElementById('letter').classList.add('show');document.getElementById('ending').hidden=false;document.getElementById('constellation').hidden=false;document.getElementById('gallery').hidden=false;document.getElementById('poemButton').hidden=false;setTimeout(()=>document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'}),350)},700)}
+function showPoem(){const card=document.getElementById('poemCard');card.classList.add('show');document.getElementById('poemButton').textContent='قصيدتي ليكي ❤️';burstHearts();setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),180)}
+function burstHearts(){const symbols=['❤️','💗','💕','💖','💘','💞'];for(let i=0;i<34;i++){const h=document.createElement('span');h.className='heart-burst';h.textContent=symbols[Math.floor(Math.random()*symbols.length)];h.style.left=(8+Math.random()*84)+'vw';h.style.bottom=(8+Math.random()*18)+'vh';h.style.setProperty('--dx',((Math.random()-.5)*220)+'px');h.style.setProperty('--rot',((Math.random()-.5)*100)+'deg');h.style.animationDelay=(Math.random()*.7)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),3600)}}
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+</script>
+</body>
+</html>
